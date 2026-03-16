@@ -1,0 +1,37 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: system-ui;
+   
+    
+}
+
+.containner{
+    background-image: url(Call\ to\ Action.png);
+    padding:83px 506px 82px 96px ;
+    width: 1110px;
+    height: 349px;
+     margin-inline: auto;
+}
+    
+    
+
+
+.containner p{
+    color: white;
+    font-size:40px ;
+    letter-spacing: -0.4px;
+    padding-bottom: 24px;
+
+
+}
+.containner a {
+    color: white;
+    background-color:#DC3545 ;
+    border-radius: 3px;
+    padding: 16px 72px 16px 72px;
+}
